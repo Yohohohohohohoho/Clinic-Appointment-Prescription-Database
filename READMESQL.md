@@ -2,8 +2,6 @@
 
 By **Lekhan Tank**
 
-Video walkthrough: [Watch on YouTube](https://youtu.be/ej_KYwZpxTY?si=XXq0lNJv5iS4OalA)
-
 ## Overview
 
 A normalized relational **SQLite** database designed for CS50's Introduction to Databases with SQL (`CS50 SQL`) final project. It models the operational workflow of a multi-department outpatient clinic—from patient registration and conflict-free appointment booking to lifecycle tracking and 1:1 prescription issuance.
